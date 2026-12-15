@@ -44,5 +44,5 @@ outputs:
     description: 'Final status of the new build when the status input was set; empty otherwise.'
 
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.cjs'

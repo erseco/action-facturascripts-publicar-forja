@@ -10,9 +10,3 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-
-  # Dockerfile dependencies (e.g., base images)
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
